@@ -3,10 +3,10 @@
 Proyecto en Python desarrollado en Google Colab que automatiza la extracción, limpieza, filtrado y exportación de tickets pendientes para equipos de Segundo Nivel (N2).
 
 ## ¿Qué hace este script?
-1. **Extracción de datos:** Consume registros desde una API REST (`JSONPlaceholder`) utilizando la librería `requests`.
-2. **Normalización y enriquecimiento:** Renombra las columnas al contexto operativo de soporte (`Ticket`, `Ingeniero_N2`, `Falla_reportada`, `Resuelto`) y asigna descripciones reales de fallas técnicas.
-3. **Clasificación de estado:** Evalúa cada ticket para etiquetarlo como `Cerrado/Resuelto` o `En Atencion - Segundo Nivel`.
-4. **Filtrado y reporte automático:** Filtra únicamente los incidentes activos, despliega una vista previa en pantalla y exporta el listado completo al archivo `reporte_incidentes_N2.csv`.
+1. **Extracción de datos:** Desde una API REST (`JSONPlaceholder`) utilizando la librería `requests`.
+2. **Normalización:** Renombra las columnas (`Ticket`, `Ingeniero_N2`, `Falla_reportada`, `Resuelto`) y asigna descripciones reales de fallas.
+3. **Clasificación de estado:** Se etiqueta como `Cerrado/Resuelto` o `En Atencion - Segundo Nivel`.
+4. **Filtrado y reporte automático:** Filtra únicamente los incidentes activos y exporta al archivo `reporte_incidentes_N2.csv`.
 
 ## Tecnologías utilizadas
 * **Python 3**
